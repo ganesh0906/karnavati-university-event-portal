@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karnavati University Event Registration Portal</title>
+    <meta
+      name="description"
+      content="Register for Karnavati University events through a modern student event registration portal."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand-block">
+        <span class="brand-mark">A</span>
+        <div>
+          <strong>Karnavati University</strong>
+          <span>Event Registration Portal</span>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+        <a href="/confirmation.html">Confirmation</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow">Karnavati University Events</span>
+          <h1>Karnavati University Event Registration Portal</h1>
+          <p>
+            Discover Karnavati University events, register with your student
+            details, and manage a smooth campus event registration workflow.
+          </p>
+
+          <div class="feature-strip">
+            <article>
+              <strong>Upcoming events</strong>
+              <span>Explore technical, cultural, and workshop registrations</span>
+            </article>
+            <article>
+              <strong>Student-first flow</strong>
+              <span>Collect complete student information in one clean form</span>
+            </article>
+            <article>
+              <strong>Cloud ready</strong>
+              <span>Built for Cloud Run today and Firestore migration later</span>
+            </article>
+          </div>
+
+          <section id="events" class="event-showcase">
+            <div class="event-showcase-header">
+              <span>What’s Happening</span>
+              <h3>Upcoming Events</h3>
+            </div>
+
+            <article class="event-highlight">
+              <div class="event-highlight-meta">
+                <span class="event-tag">Featured Event</span>
+                <strong>Tech Fest 2026</strong>
+                <p>
+                  A university-wide celebration of coding, design, innovation,
+                  and student projects with competitions, demos, and expert
+                  sessions.
+                </p>
+              </div>
+
+              <div class="event-stats">
+                <div>
+                  <span>Date</span>
+                  <strong>20 April 2026</strong>
+                </div>
+                <div>
+                  <span>Venue</span>
+                  <strong>Main Auditorium</strong>
+                </div>
+                <div>
+                  <span>Format</span>
+                  <strong>Open Registration</strong>
+                </div>
+              </div>
+            </article>
+          </section>
+        </div>
+
+        <div id="register" class="form-panel">
+          <h2>Register Now</h2>
+          <p class="form-subtitle">
+            Enter your student details to reserve your event seat.
+          </p>
+
+          <form id="registration-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <label for="name">Full Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="email">Email Address</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="studentId">Student ID</label>
+                <input
+                  id="studentId"
+                  name="studentId"
+                  type="text"
+                  placeholder="e.g. 22CSE104"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone Number</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  placeholder="Optional"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                  <option value="">Select department</option>
+                  <option value="Computer Science">Computer Science</option>
+                  <option value="Information Technology">Information Technology</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="Business Administration">Business Administration</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="year">Year of Study</label>
+                <select id="year" name="year" required>
+                  <option value="">Select year</option>
+                  <option value="1st Year">1st Year</option>
+                  <option value="2nd Year">2nd Year</option>
+                  <option value="3rd Year">3rd Year</option>
+                  <option value="4th Year">4th Year</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="event">Event Name</label>
+                <select id="event" name="event" required>
+                  <option value="">Select an event</option>
+                  <option value="Tech Fest">Tech Fest</option>
+                  <option value="Cultural Event">Cultural Event</option>
+                  <option value="Workshop">Workshop</option>
+                </select>
+              </div>
+            </div>
+
+            <button id="submit-button" type="submit" disabled>
+              <span class="button-text">Submit Registration</span>
+              <span class="button-loader" aria-hidden="true"></span>
+            </button>
+
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
